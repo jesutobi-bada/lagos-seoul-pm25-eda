@@ -35,7 +35,7 @@ An audited comparison of urban PM2.5 exposure in **Lagos, Nigeria** and **Seoul,
 
 ## Repository Structure
 
-
+```text
 lagos-seoul-pm25-eda/
 ├── data/
 │   ├── raw/                  # Ignored in Git (local source CSVs & metadata)
@@ -49,6 +49,7 @@ lagos-seoul-pm25-eda/
 │   └── 01_eda_audit.ipynb
 ├── .gitignore
 └── README.md
+```
 
 ## How to Reproduce
 
